@@ -1,6 +1,7 @@
 # JuDCB
 A Julia based framework for dynamic column breakthrough simulation and curve fitting
-[![Article DOI] （https://doi.org/10.1016/j.jclepro.2025.146771）
+
+[![Article DOI](https://img.shields.io/badge/Article%20DOI-10.1016%2Fj.jclepro.2025.146771-blue)](https://doi.org/10.1016/j.jclepro.2025.146771)
 
 ## Overview
 **JuDCB** is an open-source, Julia-based framework designed for **dynamic column breakthrough (DCB)** simulation and **multi-parameter curve fitting** in adsorption studies.  
