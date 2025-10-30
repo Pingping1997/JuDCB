@@ -25,7 +25,8 @@ end
 
 function Toth_I!()
     # @unpack N_comp, Comp_name, K_T₀, q_m₀, m_T₀, α, η, ∆H, T₀ = Toth_p
-    xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Isotherm parameter I.xlsx")
+    xls_path = joinpath(@__DIR__, "..", "input", "Isotherm parameter I.xlsx")
+    xf = XLSX.readxlsx(xls_path)
     sheet = xf["Toth"]
     N_comp::Int64 = 0;
     N_comp = Int64(sheet[2,1])
@@ -88,7 +89,8 @@ mutable struct Extended_Langmuir_parameter
 end
 
 function Extended_Langmuir_I!()
-    xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Isotherm parameter I.xlsx")  # read excel
+    xls_path = joinpath(@__DIR__, "..", "input", "Isotherm parameter I.xlsx")
+    xf = XLSX.readxlsx(xls_path) # read excel
     sheet = xf["Extended_Langmuir"]             # related sheet name
     # Initialization the parameters || Correlation data and parameters
     N_comp::Int64 = 0;                       
@@ -144,7 +146,8 @@ mutable struct Extended_dual_site_Langmuir_parameter
 end
 
 function Extended_dual_site_Langmuir_I!()
-    xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Isotherm parameter I.xlsx")
+    xls_path = joinpath(@__DIR__, "..", "input", "Isotherm parameter I.xlsx")
+    xf = XLSX.readxlsx(xls_path)
     sheet = xf["Extended_dual_site_Langmuir"]
     # Initialization the parameters || Correlation data and parameters
     N_comp::Int64 = 0;                       
@@ -203,7 +206,8 @@ mutable struct Extended_Sips_parameter
 end
 
 function Extended_Sips_I!()
-    xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Isotherm parameter I.xlsx")
+    xls_path = joinpath(@__DIR__, "..", "input", "Isotherm parameter I.xlsx")
+    xf = XLSX.readxlsx(xls_path)
     sheet = xf["Extended_Sips"]
     # Initialization the parameters || Correlation data and parameters
     N_comp::Int64 = 0;                       
@@ -266,7 +270,8 @@ end
 
 
 function Extended_Langmuir_1_I!()
-    xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Isotherm parameter I.xlsx")  # read excel
+    xls_path = joinpath(@__DIR__, "..", "input", "Isotherm parameter I.xlsx")
+    xf = XLSX.readxlsx(xls_path) # read excel
     sheet = xf["Extended_Langmuir_1"]   # related sheet name
     # Initialization the parameters || Correlation data and parameters
     N_comp::Int64 = 0;  
@@ -324,7 +329,8 @@ mutable struct SShape_parameter
 end
 
 function SShape_I!()
-    xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Isotherm parameter I.xlsx")
+    xls_path = joinpath(@__DIR__, "..", "input", "Isotherm parameter I.xlsx")
+    xf = XLSX.readxlsx(xls_path)
     sheet = xf["SShape"]
     N_comp::Int64 = 0;
     N_comp = Int64(sheet[2,1])

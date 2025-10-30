@@ -13,7 +13,7 @@ Iso_model! = Toth!
 N_comp = Iso_para.N_comp
 pr = zeros(N_comp); q⃰ = zeros(N_comp);
 k = zeros(N_comp); D_ax = zeros(N_comp);
-xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Isothermal Input.xlsx")
+xf = XLSX.readxlsx("test/4-component/input/Isothermal Input.xlsx")
 sheet1 = xf["Kinetic"]
 for i in 1 : N_comp
     k[i] = sheet1[4,i+1]
@@ -213,7 +213,7 @@ BF_y_t
 
 Alphabet = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 
             'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
-XLSX.openxlsx("Julia Breakthrough Sim & Fit/output/Isothermal Breakthrough Sim O.xlsx",mode = "rw") do xf
+XLSX.openxlsx("output/Isothermal Breakthrough Sim O.xlsx",mode = "rw") do xf
     sheet1 = xf[1]
     XLSX.rename!(sheet1, "Outlet Data")
     for j in 1:26

@@ -21,7 +21,7 @@ N_comp = Iso_para.N_comp
 ∆H = Iso_para.∆H
 pr = zeros(N_comp); q⃰ = zeros(N_comp);
 k =  zeros(N_comp); D_ax = zeros(N_comp);
-xf = XLSX.readxlsx("Julia Breakthrough Sim & Fit/input/Non-isothermal Input.xlsx")
+xf = XLSX.readxlsx("input/Non-isothermal Input.xlsx")
 sheet1 = xf["Kinetic"]
 for i in 1 : N_comp
     k[i] = sheet1[4,i+1]
